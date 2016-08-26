@@ -2,8 +2,12 @@
 
 ##Useful links
 
+**General**
+* [Data Science Wiki](https://github.com/LumoBodyTech/data-science/wiki)
+* [Analytics Repository](https://lumo-analytics.herokuapp.com/)
+* [Adminer] (http://zagzagel.herokuapp.com/)
+
+
 **Dashboards**
 * [Lumo Run Metrics Dasbhboard](https://lumo-dashboards.herokuapp.com/dash/3)
-* [Analytics Repository](https://lumo-analytics.herokuapp.com/)
-* [Data Science Wiki](https://github.com/LumoBodyTech/data-science/wiki)
-* [Adminer] (http://zagzagel.herokuapp.com/)
+* [Utilities Dashboard] (https://lumo-dashboards.herokuapp.com/dash/5)
