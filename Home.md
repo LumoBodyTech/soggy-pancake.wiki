@@ -10,4 +10,4 @@
 
 **Dashboards**
 * [Lumo Run Metrics Dasbhboard](https://lumo-dashboards.herokuapp.com/dash/3)
-* [Utilities Dashboard] (https://lumo-dashboards.herokuapp.com/dash/5)
+* [Database Utilities Dashboard] (https://lumo-dashboards.herokuapp.com/dash/5)
